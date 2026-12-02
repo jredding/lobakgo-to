@@ -1,97 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-01T00:00:00",
-      "title": "Ismael Loutfi: Heavenly Baba",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "Ismael Loutfi: Heavenly Baba",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-01T00:00:00",
-      "title": "Nick Mestad: Body Of Work",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "Nick Mestad: Body Of Work",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-01T12:00:00+00:00",
-      "title": "THE CLAY ONES OPEN MIC(Open mic)",
-      "venue": "Young Ethel's",
-      "start_time": "5:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "5:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "THE CLAY ONES OPEN MIC(Open mic)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-01T12:00:00+00:00",
-      "title": "NATE TOTA SEPTET FOLLOWED BY JAM(Music)",
-      "venue": "Young Ethel's",
-      "start_time": "9:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "9:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "NATE TOTA SEPTET FOLLOWED BY JAM(Music)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-01T19:00:00",
-      "title": "Trivia Night At Fort Hamilton",
-      "venue": "Industry City",
-      "start_time": "7:00 PM ET",
-      "end_time": "8:30 PM ET",
-      "start_time_raw": "7:00 PM",
-      "end_time_raw": "8:30 PM",
-      "description": "Trivia Tuesdays at Fort Hamilton!\nThink you&#8217;ve got what it takes? Put your knowledge to the test every Tuesday at 7 PM with rotating trivia themes, friendly competition, and plenty of surprises. Gather your team, bring your A-game, and see who comes out on top!\nEvery Tuesday | 7 PM | Upstairs at the Fort",
-      "extraction_method": "api",
-      "vendor": "Trivia Night At Fort Hamilton",
-      "location": "Industry City"
-    },
-    {
-      "date": "2026-12-01T19:00:00",
-      "title": "Spirited Away Psychic &#038; Paranormal Night",
-      "venue": "Industry City",
-      "start_time": "7:00 PM ET",
-      "end_time": "11:00 PM ET",
-      "start_time_raw": "7:00 PM",
-      "end_time_raw": "11:00 PM",
-      "description": "Gather with NYC\u2019s finest readers and psychics for a glorious evening of craft cocktails and supernatural fun, hosted by The Oracle!\n\n\n\nJoin us for a magical evening of psychic mediumship, handwriting analysis, aura photography, astrology, tarot, and so much more.\n* CHEESE READINGS\n* PSYCHIC MEDIUMSHIP\n* TAROT READINGS\n* PALM READINGS\n* PORTRAITS\n* AKASHIC RECORDS READINGS\n* PENDULUMS FOR SALE\n* AURA PHOTOGRAPHY\n* CRYSTAL BALL READINGS\n* ASTROLOGY\n* ASTROCARTOGRAPHY\n* PURSE READINGS\n* SPIRIT GUIDE READINGS\n* ANCESTRAL READINGS\n* ANGEL READINGS\n* LOVE READINGS\n* LOVE COACHING\n* CAULDRON OF INTENTIONS\n* CRYSTAL ENERGY HEALING\n* ORACLE ANSWERS\n* CRAFT COCKTAILS\n\nThis event is free to attend, and the readers charge a range of prices $20-$50.\nBarrow&#8217;s Intense NY Tasting Room, Industry City Courtyard 5/6 86 34th St, Brooklyn, NY 11232",
-      "extraction_method": "api",
-      "vendor": "Spirited Away Psychic &#038; Paranormal Night",
-      "location": "Industry City"
-    },
-    {
-      "date": "2026-12-01T20:00:00",
-      "title": "Amelia Heintzelman: How Dogs Play (Night 1)",
-      "venue": "Roulette",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": "Three performers collide, spin, fall, and intertwine in an athletic maze of child\u2019s play and menacing acts.",
-      "extraction_method": "html",
-      "vendor": "Amelia Heintzelman: How Dogs Play (Night 1)",
-      "location": "Roulette"
-    },
-    {
       "date": "2026-12-02T00:00:00",
       "title": "Cold Plunge with Kurt Braunohler",
       "venue": "Union Hall",
@@ -103,6 +12,19 @@
       "extraction_method": "html",
       "vendor": "Cold Plunge with Kurt Braunohler",
       "location": "Union Hall"
+    },
+    {
+      "date": "2026-12-02T08:30:00",
+      "title": "Go Global &#8211; Doing Business in Canada",
+      "venue": "Industry City",
+      "start_time": "8:30 AM ET",
+      "end_time": "11:00 AM ET",
+      "start_time_raw": "8:30 AM",
+      "end_time_raw": "11:00 AM",
+      "description": "Global NY, New York State\u2019s export assistance division, is pleased to announce that Ludovic Ortuno, Director of the Global NY Canada office, will speak on the opportunities to do business in Canada as part of a three-day event in New York City December 2nd \u2013 4th. During this time, New York City companies and organizations will be able to learn about the sales opportunities in Canada and how New York State grant and technical assistance programs can help companies to successfully enter the Canadian market. Global NY\u2019s \u201cGo Global \u2013 Doing Business in Canada\u201d events will take place 8:30am \u2013 11am on December 2nd in Brooklyn at Industry City, 5-2-A.",
+      "extraction_method": "api",
+      "vendor": "Go Global &#8211; Doing Business in Canada",
+      "location": "Industry City"
     },
     {
       "date": "2026-12-02T12:00:00+00:00",
@@ -197,7 +119,7 @@
     },
     {
       "date": "2026-12-03T20:00:00",
-      "title": "Interpretations: Gerry Hemingway, Lina Andonovska, and Earl Howard // Kyle Motl, Eli Wallace, and Nick Neuburg",
+      "title": "Interpretations: Gerry Hemingway, Lina Andonovska, Earl Howard, and Izumi Kimura // Kyle Motl, Eli Wallace, and Nick Neuburg",
       "venue": "Roulette",
       "start_time": null,
       "end_time": null,
@@ -205,7 +127,7 @@
       "end_time_raw": null,
       "description": "The Interpretations Series returns with two ensembles \u2014 a percussion, flute, sax, and synth quartet, and a piano, percussion, and bass trio.",
       "extraction_method": "html",
-      "vendor": "Interpretations: Gerry Hemingway, Lina Andonovska, and Earl Howard // Kyle Motl, Eli Wallace, and Nick Neuburg",
+      "vendor": "Interpretations: Gerry Hemingway, Lina Andonovska, Earl Howard, and Izumi Kimura // Kyle Motl, Eli Wallace, and Nick Neuburg",
       "location": "Roulette"
     },
     {
@@ -469,6 +391,32 @@
       "location": "Young Ethel's"
     },
     {
+      "date": "2026-12-05T12:00:00",
+      "title": "NON Non Alcoholic Wine Tasting!",
+      "venue": "Industry City",
+      "start_time": "12:00 PM ET",
+      "end_time": "2:00 PM ET",
+      "start_time_raw": "12:00 PM",
+      "end_time_raw": "2:00 PM",
+      "description": "Discover NON, the innovative Australian brand redefining alcohol-free drinking. Unlike traditional non-alcoholic wines, NON is never fermented or dealcoholized. Instead, each blend is crafted from scratch using real fruits, botanicals, herbs, and spices to create complex, sophisticated flavors.\nStop by Sahadi&#8217;s and explore a new world of alcohol-free wine alternatives!",
+      "extraction_method": "api",
+      "vendor": "NON Non Alcoholic Wine Tasting!",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-05T14:00:00",
+      "title": "Christmas Carolers at Brooklyn Made Store",
+      "venue": "Industry City",
+      "start_time": "2:00 PM ET",
+      "end_time": "4:00 PM ET",
+      "start_time_raw": "2:00 PM",
+      "end_time_raw": "4:00 PM",
+      "description": "Carolers singing a cappella Christmas classics in front of our store location.",
+      "extraction_method": "api",
+      "vendor": "Christmas Carolers at Brooklyn Made Store",
+      "location": "Industry City"
+    },
+    {
       "date": "2026-12-05T15:00:00",
       "title": "Guided Brewery Tour and Sake Tasting",
       "venue": "Industry City",
@@ -479,6 +427,19 @@
       "description": "Welcome to Brooklyn Kura! Join us for a tour of our state-of-the-art sake brewery in Industry City, Brooklyn. See first hand how we turn rice and water into delicious Brooklyn-made premium craft sake. Led by our expert brewery staff, this experience will walk you through our production facility and allow you to take in the sights, sounds and delicious smells of New York&#8217;s premier sake brewery.",
       "extraction_method": "api",
       "vendor": "Guided Brewery Tour and Sake Tasting",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-05T15:00:00",
+      "title": "Amaretto Tasting at Sahadi Spirits!",
+      "venue": "Industry City",
+      "start_time": "3:00 PM ET",
+      "end_time": "5:00 PM ET",
+      "start_time_raw": "3:00 PM",
+      "end_time_raw": "5:00 PM",
+      "description": "Join us at Sahadi Spirits on Saturday, December 5th, from 3\u20135 PM for a special tasting featuring ADRIATICO Amaretto, a modern take on a classic Italian liqueur.\nCrafted in Puglia, Italy, using locally grown, hand-picked almonds, ADRIATICO reimagines traditional amaretto with natural ingredients, less sugar, and distinctive flavor.\nDiscover both expressions:\nRoasted Almonds: Rich roasted almond notes with hints of coffee, cocoa, cinnamon, and a touch of Adriatic sea salt.\nBianco: A silky, smooth white amaretto made with crushed raw almonds and delicate vanilla notes.\nStop by, taste both, and discover a new favorite Italian liqueur!\nSaturday, December 5th | 3\u20135 PM\nSahadi Spirits",
+      "extraction_method": "api",
+      "vendor": "Amaretto Tasting at Sahadi Spirits!",
       "location": "Industry City"
     },
     {
@@ -586,6 +547,19 @@
       "location": "Union Hall"
     },
     {
+      "date": "2026-12-06T11:00:00",
+      "title": "Holiday Themes in Oils: Composition, Color &#038; Painterly Stylization",
+      "venue": "Industry City",
+      "start_time": "11:00 AM ET",
+      "end_time": "1:00 PM ET",
+      "start_time_raw": "11:00 AM",
+      "end_time_raw": "1:00 PM",
+      "description": "Find your own holiday story in oil paint. Join artist and educator Kristina Dubrovskaia for a welcoming workshop exploring festive subjects through rich color, expressive brushwork, and your own creative choices.\nBegin by choosing the holiday image that inspires you most from a selection of printed references- all provided. Each participant can work from a different image, creating a painting with its own character and mood.\nBefore you begin, Kristina will introduce the materials, explain the process, and demonstrate the techniques you\u2019ll use. You\u2019ll learn about canvas preparation and toning, then build a simple underpainting to establish your composition and main shapes. From there, you\u2019ll develop your painting with expressive brushstrokes, using light and dark tones, color relationships, and texture to bring it to life.\nThroughout the workshop, you\u2019ll discover how to simplify details, mix colors with purpose, and make confident choices about what to emphasize. You\u2019ll create your own holiday oil painting while developing practical skills you can bring to future work. A small group, with time for you\nWith just 10 participants, there\u2019s time for individual feedback, personal demonstrations, and questions throughout the session. Whether you\u2019re new to oils or already enjoy painting, you\u2019ll receive guidance tailored to your experience and your chosen subject.\nAdvance booking is required. Reserve your place!",
+      "extraction_method": "api",
+      "vendor": "Holiday Themes in Oils: Composition, Color &#038; Painterly Stylization",
+      "location": "Industry City"
+    },
+    {
       "date": "2026-12-06T11:30:00",
       "title": "Brooklyn Creative Reuse Repair Fair",
       "venue": "Industry City",
@@ -638,6 +612,19 @@
       "location": "Industry City"
     },
     {
+      "date": "2026-12-06T14:00:00",
+      "title": "Christmas Carolers at Brooklyn Made Store",
+      "venue": "Industry City",
+      "start_time": "2:00 PM ET",
+      "end_time": "4:00 PM ET",
+      "start_time_raw": "2:00 PM",
+      "end_time_raw": "4:00 PM",
+      "description": "Carolers singing a cappella Christmas classics in front of our store location.",
+      "extraction_method": "api",
+      "vendor": "Christmas Carolers at Brooklyn Made Store",
+      "location": "Industry City"
+    },
+    {
       "date": "2026-12-06T15:00:00",
       "title": "Introduction to Sake Tasting Class and Brewery Tour",
       "venue": "Industry City",
@@ -648,6 +635,19 @@
       "description": "If you\u2019ve wanted to learn the basics of sake in a fun and approachable way, this Introduction to Sake tasting class is for you! Join us in person at the Sake Studies Center at Brooklyn Kura in NYC to learn the basics of sake and enjoy a guided tasting of the most delicious sakes. We invite you to taste and learn about sake where sake is made! Get a guided brewery tour, taste and explore a set of 5 premium sakes including some fresh from the press! Let\u2019s level up your sake knowledge and have fun doing it!\nWhat\u2019s included:\nA welcome sake to get you started!\nSake 101 presentation to cover all the basics\nGuided Tasting of 4 Brooklyn Kura craft sakes as well as a premium sake from Japan.\nHandouts so you can bring your sake knowledge home\nTasting some sake fresh from the press!\nGuided tour through our new Sake Brewery\nSome nibbles to pair with your sakes\nGIVING THIS CLASS AS A GIFT??\nYou can send an e-gift card for our &#8220;Introduction to Sake&#8221; class.\nTo purchase an electronic gift card, Please visit:\nhttps://www.sakestudiescenter.com/giftcard",
       "extraction_method": "api",
       "vendor": "Introduction to Sake Tasting Class and Brewery Tour",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-06T15:00:00",
+      "title": "Turkish Wine Tasting at Sahadi Spirits!",
+      "venue": "Industry City",
+      "start_time": "3:00 PM ET",
+      "end_time": "5:00 PM ET",
+      "start_time_raw": "3:00 PM",
+      "end_time_raw": "5:00 PM",
+      "description": "Discover Selendi Family Vineyards, a boutique Turkish winery rooted in a deep respect for the land and traditional winemaking.\nCertified organic by Ecocert, Selendi&#8217;s vineyards are cultivated without pesticides or chemical intervention. Their grapes are naturally grown and carefully tended, with a commitment to protecting the land at every stage of production.\nJoin us at Sahadi&#8217;s to taste their exceptional Turkish wines and discover what makes their organic approach so special!\nSunday, December 6th | 3\u20135 PM",
+      "extraction_method": "api",
+      "vendor": "Turkish Wine Tasting at Sahadi Spirits!",
       "location": "Industry City"
     },
     {
@@ -792,10 +792,75 @@
       "extraction_method": "html",
       "vendor": "ETHAN COHN NEW QUARTET, MAX CASE(Music)",
       "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-09T00:00:00",
+      "title": "Ruby Setnik & Friends",
+      "venue": "Union Hall",
+      "start_time": null,
+      "end_time": null,
+      "start_time_raw": null,
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "Ruby Setnik & Friends",
+      "location": "Union Hall"
+    },
+    {
+      "date": "2026-12-09T00:00:00",
+      "title": "Gavin Matts: (failure)",
+      "venue": "Union Hall",
+      "start_time": null,
+      "end_time": null,
+      "start_time_raw": null,
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "Gavin Matts: (failure)",
+      "location": "Union Hall"
+    },
+    {
+      "date": "2026-12-09T12:00:00+00:00",
+      "title": "CASES PRESENT THE TURNAROUND, BLUEGRASS FOR A CAUSE(Music)",
+      "venue": "Young Ethel's",
+      "start_time": "6:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "6:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "CASES PRESENT THE TURNAROUND, BLUEGRASS FOR A CAUSE(Music)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-09T12:00:00+00:00",
+      "title": "ANALOG MONSTERS AND KEVIN WULF(Music)",
+      "venue": "Young Ethel's",
+      "start_time": "9:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "9:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "ANALOG MONSTERS AND KEVIN WULF(Music)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-09T19:30:00",
+      "title": "WE HAVE FUN STAND-UP BROUGHT TO YOU BY DAN AND ZACH(Standup )",
+      "venue": "Young Ethel's",
+      "start_time": "7:30 PM ET",
+      "end_time": null,
+      "start_time_raw": "7:30 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "WE HAVE FUN STAND-UP BROUGHT TO YOU BY DAN AND ZACH(Standup )",
+      "location": "Young Ethel's"
     }
   ],
-  "updated": "2026-12-01T11:15:37.763552+00:00",
-  "total_events": 61,
+  "updated": "2026-12-02T11:16:10.316536+00:00",
+  "total_events": 66,
   "site_name": "Park Slope Indie Music Events",
   "site_key": "park-slope-music",
   "timezone": "America/New_York",
