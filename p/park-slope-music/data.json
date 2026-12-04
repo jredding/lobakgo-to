@@ -1,45 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-03T00:00:00",
-      "title": "MUSICAL COMEDY SAVES CHRISTMAS",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "MUSICAL COMEDY SAVES CHRISTMAS",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-03T12:00:00+00:00",
-      "title": "YOUNG ETHEL\u2019S BAR-PROV EXPERIMENT(Improv Comedy)",
-      "venue": "Young Ethel's",
-      "start_time": "10:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "10:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "YOUNG ETHEL\u2019S BAR-PROV EXPERIMENT(Improv Comedy)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-03T20:00:00",
-      "title": "Interpretations: Gerry Hemingway, Lina Andonovska, Earl Howard, and Izumi Kimura // Kyle Motl, Eli Wallace, and Nick Neuburg",
-      "venue": "Roulette",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": "The Interpretations Series returns with two ensembles \u2014 a percussion, flute, sax, and synth quartet, and a piano, percussion, and bass trio.",
-      "extraction_method": "html",
-      "vendor": "Interpretations: Gerry Hemingway, Lina Andonovska, Earl Howard, and Izumi Kimura // Kyle Motl, Eli Wallace, and Nick Neuburg",
-      "location": "Roulette"
-    },
-    {
       "date": "2026-12-04T00:00:00",
       "title": "Whiplash",
       "venue": "Union Hall",
@@ -77,6 +38,19 @@
       "extraction_method": "html",
       "vendor": "KARAOKE TREMENDOUS",
       "location": "Union Hall"
+    },
+    {
+      "date": "2026-12-04T11:00:00",
+      "title": "Makers Guild Holiday Passport",
+      "venue": "Industry City",
+      "start_time": "11:00 AM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "11:00 AM",
+      "end_time_raw": "6:00 PM",
+      "description": "Happening throughout December:\nShop, explore and play your way through the Makers Guild this holiday season. Collect 8 stamps for a chance to win a $200 AMEX gift card!\nHOW IT WORKS\n\nGrab a passport. Pick one up at at the entrance to the Makers Guild or at any participating shop.\nEarn stamps. Complete activities at the shops below. Some earn 1 stamp, some earn 2.\nFill it out. Once you&#8217;ve collected 8 stamps, add your name and email to the back of your passport.\nDrop it off. Leave your passport in the mailbox at the top of the Makers Guild stairs by December 31.\nWin! You&#8217;ll be entered to win a $200 AMEX gift card*.\n\nMore info and full list of participating businesses here.",
+      "extraction_method": "api",
+      "vendor": "Makers Guild Holiday Passport",
+      "location": "Industry City"
     },
     {
       "date": "2026-12-04T12:00:00+00:00",
@@ -261,6 +235,19 @@
       "location": "Industry City"
     },
     {
+      "date": "2026-12-05T11:00:00",
+      "title": "Makers Guild Holiday Passport",
+      "venue": "Industry City",
+      "start_time": "11:00 AM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "11:00 AM",
+      "end_time_raw": "6:00 PM",
+      "description": "Happening throughout December:\nShop, explore and play your way through the Makers Guild this holiday season. Collect 8 stamps for a chance to win a $200 AMEX gift card!\nHOW IT WORKS\n\nGrab a passport. Pick one up at at the entrance to the Makers Guild or at any participating shop.\nEarn stamps. Complete activities at the shops below. Some earn 1 stamp, some earn 2.\nFill it out. Once you&#8217;ve collected 8 stamps, add your name and email to the back of your passport.\nDrop it off. Leave your passport in the mailbox at the top of the Makers Guild stairs by December 31.\nWin! You&#8217;ll be entered to win a $200 AMEX gift card*.\n\nMore info and full list of participating businesses here.",
+      "extraction_method": "api",
+      "vendor": "Makers Guild Holiday Passport",
+      "location": "Industry City"
+    },
+    {
       "date": "2026-12-05T12:00:00+00:00",
       "title": "NINJAMAN PRESENTS MATINEE MUSIC SHOW VOLUME 32(Music)",
       "venue": "Young Ethel's",
@@ -310,6 +297,19 @@
       "description": "Discover NON, the innovative Australian brand redefining alcohol-free drinking. Unlike traditional non-alcoholic wines, NON is never fermented or dealcoholized. Instead, each blend is crafted from scratch using real fruits, botanicals, herbs, and spices to create complex, sophisticated flavors.\nStop by Sahadi&#8217;s and explore a new world of alcohol-free wine alternatives!",
       "extraction_method": "api",
       "vendor": "NON Non Alcoholic Wine Tasting!",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-05T12:00:00",
+      "title": "Brooklyn Kura Holiday Market",
+      "venue": "Industry City",
+      "start_time": "12:00 PM ET",
+      "end_time": "4:00 PM ET",
+      "start_time_raw": "12:00 PM",
+      "end_time_raw": "4:00 PM",
+      "description": "Stop by and shop ceramics, accessories, and sweets from local artisans and enjoy IC brewed hot sake on Dec. 5th at the Brooklyn Kura Taproom from 1 &#8211; 4 pm.",
+      "extraction_method": "api",
+      "vendor": "Brooklyn Kura Holiday Market",
       "location": "Industry City"
     },
     {
@@ -466,6 +466,19 @@
       "description": "Find your own holiday story in oil paint. Join artist and educator Kristina Dubrovskaia for a welcoming workshop exploring festive subjects through rich color, expressive brushwork, and your own creative choices.\nBegin by choosing the holiday image that inspires you most from a selection of printed references- all provided. Each participant can work from a different image, creating a painting with its own character and mood.\nBefore you begin, Kristina will introduce the materials, explain the process, and demonstrate the techniques you\u2019ll use. You\u2019ll learn about canvas preparation and toning, then build a simple underpainting to establish your composition and main shapes. From there, you\u2019ll develop your painting with expressive brushstrokes, using light and dark tones, color relationships, and texture to bring it to life.\nThroughout the workshop, you\u2019ll discover how to simplify details, mix colors with purpose, and make confident choices about what to emphasize. You\u2019ll create your own holiday oil painting while developing practical skills you can bring to future work. A small group, with time for you\nWith just 10 participants, there\u2019s time for individual feedback, personal demonstrations, and questions throughout the session. Whether you\u2019re new to oils or already enjoy painting, you\u2019ll receive guidance tailored to your experience and your chosen subject.\nAdvance booking is required. Reserve your place!",
       "extraction_method": "api",
       "vendor": "Holiday Themes in Oils: Composition, Color &#038; Painterly Stylization",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-06T11:00:00",
+      "title": "Makers Guild Holiday Passport",
+      "venue": "Industry City",
+      "start_time": "11:00 AM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "11:00 AM",
+      "end_time_raw": "6:00 PM",
+      "description": "Happening throughout December:\nShop, explore and play your way through the Makers Guild this holiday season. Collect 8 stamps for a chance to win a $200 AMEX gift card!\nHOW IT WORKS\n\nGrab a passport. Pick one up at at the entrance to the Makers Guild or at any participating shop.\nEarn stamps. Complete activities at the shops below. Some earn 1 stamp, some earn 2.\nFill it out. Once you&#8217;ve collected 8 stamps, add your name and email to the back of your passport.\nDrop it off. Leave your passport in the mailbox at the top of the Makers Guild stairs by December 31.\nWin! You&#8217;ll be entered to win a $200 AMEX gift card*.\n\nMore info and full list of participating businesses here.",
+      "extraction_method": "api",
+      "vendor": "Makers Guild Holiday Passport",
       "location": "Industry City"
     },
     {
@@ -794,6 +807,19 @@
       "location": "Union Hall"
     },
     {
+      "date": "2026-12-10T11:00:00",
+      "title": "Makers Guild Holiday Passport",
+      "venue": "Industry City",
+      "start_time": "11:00 AM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "11:00 AM",
+      "end_time_raw": "6:00 PM",
+      "description": "Happening throughout December:\nShop, explore and play your way through the Makers Guild this holiday season. Collect 8 stamps for a chance to win a $200 AMEX gift card!\nHOW IT WORKS\n\nGrab a passport. Pick one up at at the entrance to the Makers Guild or at any participating shop.\nEarn stamps. Complete activities at the shops below. Some earn 1 stamp, some earn 2.\nFill it out. Once you&#8217;ve collected 8 stamps, add your name and email to the back of your passport.\nDrop it off. Leave your passport in the mailbox at the top of the Makers Guild stairs by December 31.\nWin! You&#8217;ll be entered to win a $200 AMEX gift card*.\n\nMore info and full list of participating businesses here.",
+      "extraction_method": "api",
+      "vendor": "Makers Guild Holiday Passport",
+      "location": "Industry City"
+    },
+    {
       "date": "2026-12-10T12:00:00+00:00",
       "title": "YOUNG ETHEL\u2019S BAR-PROV EXPERIMENT(Improv Comedy)",
       "venue": "Young Ethel's",
@@ -818,10 +844,101 @@
       "extraction_method": "html",
       "vendor": "Darmstadt at 80 Festival: Mivos Quartet plays Rebecca Saunders and Herbert Br\u00fcn // GBSR Duo // Yaron Deutsch",
       "location": "Roulette"
+    },
+    {
+      "date": "2026-12-11T00:00:00",
+      "title": "Hack City Comedy with Mic Nguyen and Jenny Arimoto",
+      "venue": "Union Hall",
+      "start_time": null,
+      "end_time": null,
+      "start_time_raw": null,
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "Hack City Comedy with Mic Nguyen and Jenny Arimoto",
+      "location": "Union Hall"
+    },
+    {
+      "date": "2026-12-11T11:00:00",
+      "title": "Makers Guild Holiday Passport",
+      "venue": "Industry City",
+      "start_time": "11:00 AM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "11:00 AM",
+      "end_time_raw": "6:00 PM",
+      "description": "Happening throughout December:\nShop, explore and play your way through the Makers Guild this holiday season. Collect 8 stamps for a chance to win a $200 AMEX gift card!\nHOW IT WORKS\n\nGrab a passport. Pick one up at at the entrance to the Makers Guild or at any participating shop.\nEarn stamps. Complete activities at the shops below. Some earn 1 stamp, some earn 2.\nFill it out. Once you&#8217;ve collected 8 stamps, add your name and email to the back of your passport.\nDrop it off. Leave your passport in the mailbox at the top of the Makers Guild stairs by December 31.\nWin! You&#8217;ll be entered to win a $200 AMEX gift card*.\n\nMore info and full list of participating businesses here.",
+      "extraction_method": "api",
+      "vendor": "Makers Guild Holiday Passport",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-11T12:00:00+00:00",
+      "title": "BLUEBIRD SALON(Staged Reading )",
+      "venue": "Young Ethel's",
+      "start_time": "7:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "7:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "BLUEBIRD SALON(Staged Reading )",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-11T12:00:00+00:00",
+      "title": "A POP PUNK HOLIDAY BENEFIT: SOMETHING BITTER// ALLAPARTUS// BAD HUMORS// FAT HEAVEN(Music)",
+      "venue": "Young Ethel's",
+      "start_time": "9:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "9:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "A POP PUNK HOLIDAY BENEFIT: SOMETHING BITTER// ALLAPARTUS// BAD HUMORS// FAT HEAVEN(Music)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-11T19:00:00",
+      "title": "The Tambours Live at Fort Hamilton",
+      "venue": "Industry City",
+      "start_time": "7:00 PM ET",
+      "end_time": "9:00 PM ET",
+      "start_time_raw": "7:00 PM",
+      "end_time_raw": "9:00 PM",
+      "description": "Join us for live Funk/Fusion/R&amp;B/Soul/Blues from the incredible Tambour Kings, craft cocktails, and plenty of whiskey.",
+      "extraction_method": "api",
+      "vendor": "The Tambours Live at Fort Hamilton",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-11T19:00:00",
+      "title": "An Evening performance of our Holiday Show @ PuppetWorks",
+      "venue": "Industry City",
+      "start_time": "7:00 PM ET",
+      "end_time": "8:00 PM ET",
+      "start_time_raw": "7:00 PM",
+      "end_time_raw": "8:00 PM",
+      "description": "Nutcracker Sweets\nTchaikovsky&#8217;s &#8216;Land of Sweets&#8217; dances\n(non-religious)\n&amp; The Steadfast Tin Soldier\nAndersen&#8217;s Toy Story\nadapted for Marionettes by Nicolas Coppola\n(55 minutes, suggested for ages 2 and up)",
+      "extraction_method": "api",
+      "vendor": "An Evening performance of our Holiday Show @ PuppetWorks",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-11T20:00:00",
+      "title": "Darmstadt at 80 Festival: International Contemporary Ensemble x Tri-Centric plays Anthony Braxton\u2019s Thunder Music // GBSR Duo plays Stockhausen\u2019s Kontakte",
+      "venue": "Roulette",
+      "start_time": null,
+      "end_time": null,
+      "start_time_raw": null,
+      "end_time_raw": null,
+      "description": "Two evenings bring together artists representing the radical spirit that continues to shape the landscape of contemporary music.",
+      "extraction_method": "html",
+      "vendor": "Darmstadt at 80 Festival: International Contemporary Ensemble x Tri-Centric plays Anthony Braxton\u2019s Thunder Music // GBSR Duo plays Stockhausen\u2019s Kontakte",
+      "location": "Roulette"
     }
   ],
-  "updated": "2026-12-03T11:16:56.386311+00:00",
-  "total_events": 63,
+  "updated": "2026-12-04T11:15:40.754892+00:00",
+  "total_events": 72,
   "site_name": "Park Slope Indie Music Events",
   "site_key": "park-slope-music",
   "timezone": "America/New_York",
