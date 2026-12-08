@@ -1,58 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-07T00:00:00",
-      "title": "Frankenstein's Baby",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "Frankenstein's Baby",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-07T12:00:00+00:00",
-      "title": "BOLDLY! THE SHOW(Comedy)",
-      "venue": "Young Ethel's",
-      "start_time": "8:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "8:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "BOLDLY! THE SHOW(Comedy)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-07T12:00:00+00:00",
-      "title": "DOODLE MIC(Open mic)",
-      "venue": "Young Ethel's",
-      "start_time": "10:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "10:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "DOODLE MIC(Open mic)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-07T16:30:00",
-      "title": "TRL: TODDLER REQUEST LIVE! A FAMILY FRIENDLY HAPPY HOUR FEATURING A SING-ALONG(Music)",
-      "venue": "Young Ethel's",
-      "start_time": "4:30 PM ET",
-      "end_time": null,
-      "start_time_raw": "4:30 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "TRL: TODDLER REQUEST LIVE! A FAMILY FRIENDLY HAPPY HOUR FEATURING A SING-ALONG(Music)",
-      "location": "Young Ethel's"
-    },
-    {
       "date": "2026-12-08T00:00:00",
       "title": "PRETTY  MAJOR Hosted by Jay Jurden",
       "venue": "Union Hall",
@@ -77,6 +25,19 @@
       "extraction_method": "html",
       "vendor": "CLAY ONES OPEN MIC(Open mic)",
       "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-08T12:00:00",
+      "title": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "venue": "Industry City",
+      "start_time": "12:00 PM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "12:00 PM",
+      "end_time_raw": "6:00 PM",
+      "description": "\u2019Tis the season for gifting. Join us in store for our Days of Deals and check off your holiday list with something special for everyone.\n\u2022 12/7/26 \u2013 12/8/26: BOGO 50% Off 2-Wick Candles (Buy One 2-Wick Candle, Get One 50% Off)\n\u2022 12/9/26 \u2013 12/10/26: 25% Off In Store\n\u2022 12/11/26 \u2013 12/12/26: Spend $100, Get 20% Off\n\u2022 12/13/26 \u2013 12/14/26: 25% Off Single Candles\n*Exclusions apply: subscriptions, gift cards, bundles, sets, 3rd-party items, Pura products, and sale items.",
+      "extraction_method": "api",
+      "vendor": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "location": "Industry City"
     },
     {
       "date": "2026-12-08T19:00:00",
@@ -170,6 +131,19 @@
       "location": "Young Ethel's"
     },
     {
+      "date": "2026-12-09T12:00:00",
+      "title": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "venue": "Industry City",
+      "start_time": "12:00 PM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "12:00 PM",
+      "end_time_raw": "6:00 PM",
+      "description": "\u2019Tis the season for gifting. Join us in store for our Days of Deals and check off your holiday list with something special for everyone.\n\u2022 12/7/26 \u2013 12/8/26: BOGO 50% Off 2-Wick Candles (Buy One 2-Wick Candle, Get One 50% Off)\n\u2022 12/9/26 \u2013 12/10/26: 25% Off In Store\n\u2022 12/11/26 \u2013 12/12/26: Spend $100, Get 20% Off\n\u2022 12/13/26 \u2013 12/14/26: 25% Off Single Candles\n*Exclusions apply: subscriptions, gift cards, bundles, sets, 3rd-party items, Pura products, and sale items.",
+      "extraction_method": "api",
+      "vendor": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "location": "Industry City"
+    },
+    {
       "date": "2026-12-09T19:30:00",
       "title": "WE HAVE FUN STAND-UP BROUGHT TO YOU BY DAN AND ZACH(Standup )",
       "venue": "Young Ethel's",
@@ -233,6 +207,19 @@
       "extraction_method": "html",
       "vendor": "YOUNG ETHEL\u2019S BAR-PROV EXPERIMENT(Improv Comedy)",
       "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-10T12:00:00",
+      "title": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "venue": "Industry City",
+      "start_time": "12:00 PM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "12:00 PM",
+      "end_time_raw": "6:00 PM",
+      "description": "\u2019Tis the season for gifting. Join us in store for our Days of Deals and check off your holiday list with something special for everyone.\n\u2022 12/7/26 \u2013 12/8/26: BOGO 50% Off 2-Wick Candles (Buy One 2-Wick Candle, Get One 50% Off)\n\u2022 12/9/26 \u2013 12/10/26: 25% Off In Store\n\u2022 12/11/26 \u2013 12/12/26: Spend $100, Get 20% Off\n\u2022 12/13/26 \u2013 12/14/26: 25% Off Single Candles\n*Exclusions apply: subscriptions, gift cards, bundles, sets, 3rd-party items, Pura products, and sale items.",
+      "extraction_method": "api",
+      "vendor": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "location": "Industry City"
     },
     {
       "date": "2026-12-10T20:00:00",
@@ -326,6 +313,19 @@
       "location": "Young Ethel's"
     },
     {
+      "date": "2026-12-11T12:00:00",
+      "title": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "venue": "Industry City",
+      "start_time": "12:00 PM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "12:00 PM",
+      "end_time_raw": "6:00 PM",
+      "description": "\u2019Tis the season for gifting. Join us in store for our Days of Deals and check off your holiday list with something special for everyone.\n\u2022 12/7/26 \u2013 12/8/26: BOGO 50% Off 2-Wick Candles (Buy One 2-Wick Candle, Get One 50% Off)\n\u2022 12/9/26 \u2013 12/10/26: 25% Off In Store\n\u2022 12/11/26 \u2013 12/12/26: Spend $100, Get 20% Off\n\u2022 12/13/26 \u2013 12/14/26: 25% Off Single Candles\n*Exclusions apply: subscriptions, gift cards, bundles, sets, 3rd-party items, Pura products, and sale items.",
+      "extraction_method": "api",
+      "vendor": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "location": "Industry City"
+    },
+    {
       "date": "2026-12-11T19:00:00",
       "title": "The Tambours Live at Fort Hamilton",
       "venue": "Industry City",
@@ -349,6 +349,19 @@
       "description": "Nutcracker Sweets\nTchaikovsky&#8217;s &#8216;Land of Sweets&#8217; dances\n(non-religious)\n&amp; The Steadfast Tin Soldier\nAndersen&#8217;s Toy Story\nadapted for Marionettes by Nicolas Coppola\n(55 minutes, suggested for ages 2 and up)",
       "extraction_method": "api",
       "vendor": "An Evening performance of our Holiday Show @ PuppetWorks",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-11T19:00:00",
+      "title": "Christmas Cards Live: A Holiday Concert Benefiting the Immigrant Defense Project",
+      "venue": "Industry City",
+      "start_time": "7:00 PM ET",
+      "end_time": "11:00 PM ET",
+      "start_time_raw": "7:00 PM",
+      "end_time_raw": "11:00 PM",
+      "description": "Live music. Holiday classics. A great cause.\nA bluesy &#8220;Frosty the Snowman,&#8221; unexpected takes on Christmas classics, punk, folk and original songs.\nJoin Brooklyn musicians Victor V. Gurbo and Mark Caserta, King Missile founder John S. Hall and special guests for a free concert celebrating the release of Christmas Cards, an unconventional 27-track holiday album featuring 32 New York musicians, artists and writers.\nLimited edition, hand numbered CDs will be available for purchase, with proceeds benefiting the Immigrant Defense Project and its work supporting immigrants facing detention and deportation.\nFree admission. No cover. Walk-ins welcome.\nLearn more about the album at victorvgurbo.com/christmascards.",
+      "extraction_method": "api",
+      "vendor": "Christmas Cards Live: A Holiday Concert Benefiting the Immigrant Defense Project",
       "location": "Industry City"
     },
     {
@@ -415,6 +428,32 @@
       "extraction_method": "html",
       "vendor": "Beyonc\u00e9, Doechii, and everything in btwn with DJ Mariko",
       "location": "Union Hall"
+    },
+    {
+      "date": "2026-12-12T10:00:00",
+      "title": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "venue": "Industry City",
+      "start_time": "10:00 AM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "10:00 AM",
+      "end_time_raw": "6:00 PM",
+      "description": "\u2019Tis the season for gifting. Join us in store for our Days of Deals and check off your holiday list with something special for everyone.\n\u2022 12/7/26 \u2013 12/8/26: BOGO 50% Off 2-Wick Candles (Buy One 2-Wick Candle, Get One 50% Off)\n\u2022 12/9/26 \u2013 12/10/26: 25% Off In Store\n\u2022 12/11/26 \u2013 12/12/26: Spend $100, Get 20% Off\n\u2022 12/13/26 \u2013 12/14/26: 25% Off Single Candles\n*Exclusions apply: subscriptions, gift cards, bundles, sets, 3rd-party items, Pura products, and sale items.",
+      "extraction_method": "api",
+      "vendor": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-12T10:00:00",
+      "title": "Mini Artists Table at Kohler",
+      "venue": "Industry City",
+      "start_time": "10:00 AM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "10:00 AM",
+      "end_time_raw": "6:00 PM",
+      "description": "Christmas at IC &#8211; Kohler Showroom: Mini Artists Table &#8211; coloring activity for kids and families.",
+      "extraction_method": "api",
+      "vendor": "Mini Artists Table at Kohler",
+      "location": "Industry City"
     },
     {
       "date": "2026-12-12T11:00:00",
@@ -521,6 +560,19 @@
       "location": "Industry City"
     },
     {
+      "date": "2026-12-12T12:00:00",
+      "title": "2026 She Did That. Holiday Bazaar &#8211; Cheers to 10 years",
+      "venue": "Industry City",
+      "start_time": "12:00 PM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "12:00 PM",
+      "end_time_raw": "6:00 PM",
+      "description": "Cheers to 10 years! Join She Did That. Holiday Bazaar at Industry City in Brooklyn for a festive day of shopping 60+ Black-owned brands, discovering beautiful gifts, and celebrating a decade of Black entrepreneurship.",
+      "extraction_method": "api",
+      "vendor": "2026 She Did That. Holiday Bazaar &#8211; Cheers to 10 years",
+      "location": "Industry City"
+    },
+    {
       "date": "2026-12-12T12:30:00",
       "title": "Dried Flower Resin Ornament Making Workshop Hosted by little bloomtale \u00d7 KAJIHA",
       "venue": "Industry City",
@@ -609,6 +661,19 @@
       "description": "Celebrate the season with a taste of Lebanese wine history!\nJoin us at Sahadi Spirits for a special holiday tasting featuring Ch\u00e2teau Ksara, Lebanon&#8217;s oldest winery, established in 1857 in the heart of the Bekaa Valley.\nThe story begins with a group of French Jesuit monks who inherited the land. Their vision helped lay the foundation for Lebanon&#8217;s modern wine industry. Today, Ksara continues that legacy, blending generations of tradition with modern winemaking.\nStop by, discover the history, and find a bottle to share around your holiday table!",
       "extraction_method": "api",
       "vendor": "Chateau Ksara Lebanese Wine Tasting!",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-12T15:30:00",
+      "title": "Collaging The Subconscious",
+      "venue": "Industry City",
+      "start_time": "3:30 PM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "3:30 PM",
+      "end_time_raw": "6:00 PM",
+      "description": "This beginner-friendly collage workshop unleashes participants\u2019 creativity in a judgement-free environment. First we will learn how Surrealist artists used chance as a tool to tap into their unconscious mind in the early 20th century, then experiment with various techniques to make a unique work of art that you can take home.\nMaterials Included",
+      "extraction_method": "api",
+      "vendor": "Collaging The Subconscious",
       "location": "Industry City"
     },
     {
@@ -714,6 +779,19 @@
       "extraction_method": "html",
       "vendor": "Jenny & Alex Try New Jokes",
       "location": "Union Hall"
+    },
+    {
+      "date": "2026-12-13T10:00:00",
+      "title": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "venue": "Industry City",
+      "start_time": "10:00 AM ET",
+      "end_time": "6:00 PM ET",
+      "start_time_raw": "10:00 AM",
+      "end_time_raw": "6:00 PM",
+      "description": "\u2019Tis the season for gifting. Join us in store for our Days of Deals and check off your holiday list with something special for everyone.\n\u2022 12/7/26 \u2013 12/8/26: BOGO 50% Off 2-Wick Candles (Buy One 2-Wick Candle, Get One 50% Off)\n\u2022 12/9/26 \u2013 12/10/26: 25% Off In Store\n\u2022 12/11/26 \u2013 12/12/26: Spend $100, Get 20% Off\n\u2022 12/13/26 \u2013 12/14/26: 25% Off Single Candles\n*Exclusions apply: subscriptions, gift cards, bundles, sets, 3rd-party items, Pura products, and sale items.",
+      "extraction_method": "api",
+      "vendor": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
+      "location": "Industry City"
     },
     {
       "date": "2026-12-13T11:00:00",
@@ -974,10 +1052,75 @@
       "extraction_method": "html",
       "vendor": "TRL: TODDLER REQUEST LIVE! A FAMILY FRIENDLY HAPPY HOUR FEATURING A SING-ALONG(Music)",
       "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-15T00:00:00",
+      "title": "Charlie Bardey Presents THE PROMISE OF THE HEARTH  Part III",
+      "venue": "Union Hall",
+      "start_time": null,
+      "end_time": null,
+      "start_time_raw": null,
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "Charlie Bardey Presents THE PROMISE OF THE HEARTH  Part III",
+      "location": "Union Hall"
+    },
+    {
+      "date": "2026-12-15T12:00:00+00:00",
+      "title": "THE CLAY ONES OPEN MIC(Open mic)",
+      "venue": "Young Ethel's",
+      "start_time": "5:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "5:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "THE CLAY ONES OPEN MIC(Open mic)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-15T12:00:00+00:00",
+      "title": "FEELZ RIGHT QUIZ NIGHT PROUDLY PRESENTS THE THIRD ANNUAL VEWWY MEWWY QUISSMAS QUIZ(Trivia)",
+      "venue": "Young Ethel's",
+      "start_time": "7:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "7:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "FEELZ RIGHT QUIZ NIGHT PROUDLY PRESENTS THE THIRD ANNUAL VEWWY MEWWY QUISSMAS QUIZ(Trivia)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-15T12:00:00+00:00",
+      "title": "ENEMIES TO LOVERS IS COMING HOME FOR THE HOLIDAYS(Comedy)",
+      "venue": "Young Ethel's",
+      "start_time": "9:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "9:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "ENEMIES TO LOVERS IS COMING HOME FOR THE HOLIDAYS(Comedy)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-15T19:00:00",
+      "title": "Brooklyn Books &#038; Booze Reading Series at Barrow&#8217;s Intense",
+      "venue": "Industry City",
+      "start_time": "7:00 PM ET",
+      "end_time": "9:00 PM ET",
+      "start_time_raw": "7:00 PM",
+      "end_time_raw": "9:00 PM",
+      "description": "Brooklyn Books &amp; Booze&#8217;s monthly reading series returns Tuesday, December 15 at 7pm at Barrow&#8217;s Intense in Industry City! Join award-winning authors who&#8217;ll be reading from their recent works: A.T. Sayre, Victoria Dalpe, Fran Hawthorne, and Julia Spink Mills, along with host/author Randee Dawn for an evening of sips, stories, and a salon-like atmosphere.",
+      "extraction_method": "api",
+      "vendor": "Brooklyn Books &#038; Booze Reading Series at Barrow&#8217;s Intense",
+      "location": "Industry City"
     }
   ],
-  "updated": "2026-12-07T11:19:59.217824+00:00",
-  "total_events": 75,
+  "updated": "2026-12-08T11:19:26.208003+00:00",
+  "total_events": 86,
   "site_name": "Park Slope Indie Music Events",
   "site_key": "park-slope-music",
   "timezone": "America/New_York",
