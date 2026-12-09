@@ -1,84 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-08T00:00:00",
-      "title": "PRETTY  MAJOR Hosted by Jay Jurden",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "PRETTY  MAJOR Hosted by Jay Jurden",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-08T12:00:00+00:00",
-      "title": "CLAY ONES OPEN MIC(Open mic)",
-      "venue": "Young Ethel's",
-      "start_time": "5:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "5:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "CLAY ONES OPEN MIC(Open mic)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-08T12:00:00",
-      "title": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
-      "venue": "Industry City",
-      "start_time": "12:00 PM ET",
-      "end_time": "6:00 PM ET",
-      "start_time_raw": "12:00 PM",
-      "end_time_raw": "6:00 PM",
-      "description": "\u2019Tis the season for gifting. Join us in store for our Days of Deals and check off your holiday list with something special for everyone.\n\u2022 12/7/26 \u2013 12/8/26: BOGO 50% Off 2-Wick Candles (Buy One 2-Wick Candle, Get One 50% Off)\n\u2022 12/9/26 \u2013 12/10/26: 25% Off In Store\n\u2022 12/11/26 \u2013 12/12/26: Spend $100, Get 20% Off\n\u2022 12/13/26 \u2013 12/14/26: 25% Off Single Candles\n*Exclusions apply: subscriptions, gift cards, bundles, sets, 3rd-party items, Pura products, and sale items.",
-      "extraction_method": "api",
-      "vendor": "Brooklyn Candle Studio Days of Deals &#8211; Up to 25% off",
-      "location": "Industry City"
-    },
-    {
-      "date": "2026-12-08T19:00:00",
-      "title": "Trivia Night At Fort Hamilton",
-      "venue": "Industry City",
-      "start_time": "7:00 PM ET",
-      "end_time": "8:30 PM ET",
-      "start_time_raw": "7:00 PM",
-      "end_time_raw": "8:30 PM",
-      "description": "Trivia Tuesdays at Fort Hamilton!\nThink you&#8217;ve got what it takes? Put your knowledge to the test every Tuesday at 7 PM with rotating trivia themes, friendly competition, and plenty of surprises. Gather your team, bring your A-game, and see who comes out on top!\nEvery Tuesday | 7 PM | Upstairs at the Fort",
-      "extraction_method": "api",
-      "vendor": "Trivia Night At Fort Hamilton",
-      "location": "Industry City"
-    },
-    {
-      "date": "2026-12-08T19:30:00",
-      "title": "POP CULTURE TRIVIA TIME MACHINE HOSTED BY THE BACON BOY! FIRST PLACE TEAM GETS $50 OFF THEIR BAR-TAB!(Trivia)",
-      "venue": "Young Ethel's",
-      "start_time": "7:30 PM ET",
-      "end_time": null,
-      "start_time_raw": "7:30 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "POP CULTURE TRIVIA TIME MACHINE HOSTED BY THE BACON BOY! FIRST PLACE TEAM GETS $50 OFF THEIR BAR-TAB!(Trivia)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-08T21:30:00",
-      "title": "ETHAN COHN NEW QUARTET, MAX CASE(Music)",
-      "venue": "Young Ethel's",
-      "start_time": "9:30 PM ET",
-      "end_time": null,
-      "start_time_raw": "9:30 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "ETHAN COHN NEW QUARTET, MAX CASE(Music)",
-      "location": "Young Ethel's"
-    },
-    {
       "date": "2026-12-09T00:00:00",
       "title": "Ruby Setnik & Friends",
       "venue": "Union Hall",
@@ -362,6 +284,19 @@
       "description": "Live music. Holiday classics. A great cause.\nA bluesy &#8220;Frosty the Snowman,&#8221; unexpected takes on Christmas classics, punk, folk and original songs.\nJoin Brooklyn musicians Victor V. Gurbo and Mark Caserta, King Missile founder John S. Hall and special guests for a free concert celebrating the release of Christmas Cards, an unconventional 27-track holiday album featuring 32 New York musicians, artists and writers.\nLimited edition, hand numbered CDs will be available for purchase, with proceeds benefiting the Immigrant Defense Project and its work supporting immigrants facing detention and deportation.\nFree admission. No cover. Walk-ins welcome.\nLearn more about the album at victorvgurbo.com/christmascards.",
       "extraction_method": "api",
       "vendor": "Christmas Cards Live: A Holiday Concert Benefiting the Immigrant Defense Project",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-11T19:00:00",
+      "title": "Baltic Street Wellness Solution&#8217;s: VIBE 2: HAVANA NIGHTS",
+      "venue": "Industry City",
+      "start_time": "7:00 PM ET",
+      "end_time": "11:00 PM ET",
+      "start_time_raw": "7:00 PM",
+      "end_time_raw": "11:00 PM",
+      "description": "Last year, Baltic Street Wellness Solutions transported you to New Orleans for an unforgettable evening inspired by the soul, sound, and spirit of Jazz.\nThis year, we\u2019re turning up the heat.\nJoin us for V.I.B.E. 2: Havana Nights, an immersive fundraising experience inspired by the vibrant music, movement, color, culture, and energy of Havana, Cuba.\nFor one special night, the Isaac Brown Healing Art &amp; Community Center will be transformed into a warm Havana evening where culture, community, and celebration come alive.\nExperience the sounds of Raffa Boys Latin Band, bringing the rhythms and energy of live Latin music to the V.I.B.E. 2 stage. Step into the atmosphere with a live cigar-rolling experience presented by La Casa Grande, and once again, Designs by Cammy will transform the space through immersive d\u00e9cor, ambiance, and environmental design\u2014bringing the spirit of Havana to life in the heart of Brooklyn.\nAdd great food, dancing, culture, community, and plenty of good vibes, and Havana Nights becomes more than a theme\u2014it becomes an experience.\nBut at the heart of V.I.B.E. is a purpose.\nV.I.B.E. is where culture, community, connection, and purpose come together. Every ticket, partnership, and contribution supports the mission and community impact of Baltic Street Wellness Solutions and helps us continue creating spaces and opportunities that promote wellness, recovery, creativity, belonging, and stronger communities.\nSo dress for the occasion, bring your dancing shoes, and prepare to experience a little Havana without ever leaving Brooklyn.",
+      "extraction_method": "api",
+      "vendor": "Baltic Street Wellness Solution&#8217;s: VIBE 2: HAVANA NIGHTS",
       "location": "Industry City"
     },
     {
@@ -1067,6 +1002,19 @@
       "location": "Union Hall"
     },
     {
+      "date": "2026-12-15T00:00:00",
+      "title": "Honey Drops the Act at Union Hall",
+      "venue": "Union Hall",
+      "start_time": null,
+      "end_time": null,
+      "start_time_raw": null,
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "Honey Drops the Act at Union Hall",
+      "location": "Union Hall"
+    },
+    {
       "date": "2026-12-15T12:00:00+00:00",
       "title": "THE CLAY ONES OPEN MIC(Open mic)",
       "venue": "Young Ethel's",
@@ -1117,10 +1065,49 @@
       "extraction_method": "api",
       "vendor": "Brooklyn Books &#038; Booze Reading Series at Barrow&#8217;s Intense",
       "location": "Industry City"
+    },
+    {
+      "date": "2026-12-16T12:00:00+00:00",
+      "title": "CARROLL STREET COLLECTIVE READING SERIES(Reading)",
+      "venue": "Young Ethel's",
+      "start_time": "6:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "6:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "CARROLL STREET COLLECTIVE READING SERIES(Reading)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-16T12:00:00+00:00",
+      "title": "PUNK SHOW FEAT SPIKE POLITE AND SEWAGE// GOTHAM CITY RIOT// THE 86\u2019S// SKITZOPOLIS(Music)",
+      "venue": "Young Ethel's",
+      "start_time": "9:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "9:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "PUNK SHOW FEAT SPIKE POLITE AND SEWAGE// GOTHAM CITY RIOT// THE 86\u2019S// SKITZOPOLIS(Music)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-16T19:30:00",
+      "title": "WE HAVE FUN STANDUP BROUGHT TO YOU BY DAN AND ZACH(Standup )",
+      "venue": "Young Ethel's",
+      "start_time": "7:30 PM ET",
+      "end_time": null,
+      "start_time_raw": "7:30 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "WE HAVE FUN STANDUP BROUGHT TO YOU BY DAN AND ZACH(Standup )",
+      "location": "Young Ethel's"
     }
   ],
-  "updated": "2026-12-08T11:19:26.208003+00:00",
-  "total_events": 86,
+  "updated": "2026-12-09T11:15:47.775576+00:00",
+  "total_events": 85,
   "site_name": "Park Slope Indie Music Events",
   "site_key": "park-slope-music",
   "timezone": "America/New_York",
