@@ -1,71 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-14T00:00:00",
-      "title": "Untitled New Miss Claus Musical",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "Untitled New Miss Claus Musical",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-14T00:00:00",
-      "title": "Untitled New Miss Claus Musical (second show added)",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "Untitled New Miss Claus Musical (second show added)",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-14T12:00:00+00:00",
-      "title": "FRESH HORSES(Music)",
-      "venue": "Young Ethel's",
-      "start_time": "8:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "8:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "FRESH HORSES(Music)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-14T12:00:00+00:00",
-      "title": "DOODLE MIC(Open mic)",
-      "venue": "Young Ethel's",
-      "start_time": "10:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "10:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "DOODLE MIC(Open mic)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-14T16:30:00",
-      "title": "TRL: TODDLER REQUEST LIVE! A FAMILY FRIENDLY HAPPY HOUR FEATURING A SING-ALONG(Music)",
-      "venue": "Young Ethel's",
-      "start_time": "4:30 PM ET",
-      "end_time": null,
-      "start_time_raw": "4:30 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "TRL: TODDLER REQUEST LIVE! A FAMILY FRIENDLY HAPPY HOUR FEATURING A SING-ALONG(Music)",
-      "location": "Young Ethel's"
-    },
-    {
       "date": "2026-12-15T00:00:00",
       "title": "Charlie Bardey Presents THE PROMISE OF THE HEARTH  Part III",
       "venue": "Union Hall",
@@ -275,7 +210,7 @@
     },
     {
       "date": "2026-12-17T20:00:00",
-      "title": "Ka Baird & Chris Ryan Williams \u201cEnthalpy\u201d Record Release // Leila Bordreuil & Luke Stewart",
+      "title": "Ka Baird & Chris Ryan Williams Enthalpy Record Release // Leila Bordreuil & Luke Stewart",
       "venue": "Roulette",
       "start_time": null,
       "end_time": null,
@@ -283,7 +218,7 @@
       "end_time_raw": null,
       "description": "Baird and Williams celebrate their first duo album on Outside Time Records, opened by an improvised cello and bass duo.",
       "extraction_method": "html",
-      "vendor": "Ka Baird & Chris Ryan Williams \u201cEnthalpy\u201d Record Release // Leila Bordreuil & Luke Stewart",
+      "vendor": "Ka Baird & Chris Ryan Williams Enthalpy Record Release // Leila Bordreuil & Luke Stewart",
       "location": "Roulette"
     },
     {
@@ -922,10 +857,49 @@
       "extraction_method": "html",
       "vendor": "Phill Niblock Winter Solstice 2026: 6 Hours of Music and Film",
       "location": "Roulette"
+    },
+    {
+      "date": "2026-12-22T12:00:00+00:00",
+      "title": "THE CLAY ONES OPEN MIC(Open mic)",
+      "venue": "Young Ethel's",
+      "start_time": "5:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "5:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "THE CLAY ONES OPEN MIC(Open mic)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-22T19:00:00",
+      "title": "Trivia Night At Fort Hamilton",
+      "venue": "Industry City",
+      "start_time": "7:00 PM ET",
+      "end_time": "8:30 PM ET",
+      "start_time_raw": "7:00 PM",
+      "end_time_raw": "8:30 PM",
+      "description": "Trivia Tuesdays at Fort Hamilton!\nThink you&#8217;ve got what it takes? Put your knowledge to the test every Tuesday at 7 PM with rotating trivia themes, friendly competition, and plenty of surprises. Gather your team, bring your A-game, and see who comes out on top!\nEvery Tuesday | 7 PM | Upstairs at the Fort",
+      "extraction_method": "api",
+      "vendor": "Trivia Night At Fort Hamilton",
+      "location": "Industry City"
+    },
+    {
+      "date": "2026-12-22T19:30:00",
+      "title": "F-WORD TRIVIA. SAM HOSTS A TRIVIA AND THE WINNING TEAM GETS $50 OFF THEIR BARTAB(Trivia)",
+      "venue": "Young Ethel's",
+      "start_time": "7:30 PM ET",
+      "end_time": null,
+      "start_time_raw": "7:30 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "F-WORD TRIVIA. SAM HOSTS A TRIVIA AND THE WINNING TEAM GETS $50 OFF THEIR BARTAB(Trivia)",
+      "location": "Young Ethel's"
     }
   ],
-  "updated": "2026-12-14T11:15:28.681085+00:00",
-  "total_events": 71,
+  "updated": "2026-12-15T11:15:52.939927+00:00",
+  "total_events": 69,
   "site_name": "Park Slope Indie Music Events",
   "site_key": "park-slope-music",
   "timezone": "America/New_York",
