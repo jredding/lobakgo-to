@@ -1,84 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-15T00:00:00",
-      "title": "Charlie Bardey Presents THE PROMISE OF THE HEARTH  Part III",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "Charlie Bardey Presents THE PROMISE OF THE HEARTH  Part III",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-15T00:00:00",
-      "title": "Honey Drops the Act at Union Hall",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "Honey Drops the Act at Union Hall",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-15T12:00:00+00:00",
-      "title": "THE CLAY ONES OPEN MIC(Open mic)",
-      "venue": "Young Ethel's",
-      "start_time": "5:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "5:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "THE CLAY ONES OPEN MIC(Open mic)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-15T12:00:00+00:00",
-      "title": "FEELZ RIGHT QUIZ NIGHT PROUDLY PRESENTS THE THIRD ANNUAL VEWWY MEWWY QUISSMAS QUIZ(Trivia)",
-      "venue": "Young Ethel's",
-      "start_time": "7:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "7:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "FEELZ RIGHT QUIZ NIGHT PROUDLY PRESENTS THE THIRD ANNUAL VEWWY MEWWY QUISSMAS QUIZ(Trivia)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-15T12:00:00+00:00",
-      "title": "ENEMIES TO LOVERS IS COMING HOME FOR THE HOLIDAYS(Comedy)",
-      "venue": "Young Ethel's",
-      "start_time": "9:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "9:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "ENEMIES TO LOVERS IS COMING HOME FOR THE HOLIDAYS(Comedy)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-15T19:00:00",
-      "title": "Brooklyn Books &#038; Booze Reading Series at Barrow&#8217;s Intense",
-      "venue": "Industry City",
-      "start_time": "7:00 PM ET",
-      "end_time": "9:00 PM ET",
-      "start_time_raw": "7:00 PM",
-      "end_time_raw": "9:00 PM",
-      "description": "Brooklyn Books &amp; Booze&#8217;s monthly reading series returns Tuesday, December 15 at 7pm at Barrow&#8217;s Intense in Industry City! Join award-winning authors who&#8217;ll be reading from their recent works: A.T. Sayre, Victoria Dalpe, Fran Hawthorne, and Julia Spink Mills, along with host/author Randee Dawn for an evening of sips, stories, and a salon-like atmosphere.",
-      "extraction_method": "api",
-      "vendor": "Brooklyn Books &#038; Booze Reading Series at Barrow&#8217;s Intense",
-      "location": "Industry City"
-    },
-    {
       "date": "2026-12-16T00:00:00",
       "title": "Invisible Architecture: An Evening of Comedy with Charlie Flynn",
       "venue": "Union Hall",
@@ -440,19 +362,6 @@
       "description": null,
       "extraction_method": "html",
       "vendor": "THE VERY SWELL VARIETY SHOW(Variety)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-19T12:00:00+00:00",
-      "title": "COMMUNITEASE, A MUTUAL AID SHOW(Draglesque)",
-      "venue": "Young Ethel's",
-      "start_time": "1:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "1:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "COMMUNITEASE, A MUTUAL AID SHOW(Draglesque)",
       "location": "Young Ethel's"
     },
     {
@@ -896,10 +805,23 @@
       "extraction_method": "html",
       "vendor": "F-WORD TRIVIA. SAM HOSTS A TRIVIA AND THE WINNING TEAM GETS $50 OFF THEIR BARTAB(Trivia)",
       "location": "Young Ethel's"
+    },
+    {
+      "date": "2026-12-23T00:00:00",
+      "title": "Pizzazz with Gary Gulman",
+      "venue": "Union Hall",
+      "start_time": null,
+      "end_time": null,
+      "start_time_raw": null,
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "Pizzazz with Gary Gulman",
+      "location": "Union Hall"
     }
   ],
-  "updated": "2026-12-15T11:15:52.939927+00:00",
-  "total_events": 69,
+  "updated": "2026-12-16T11:16:50.236223+00:00",
+  "total_events": 63,
   "site_name": "Park Slope Indie Music Events",
   "site_key": "park-slope-music",
   "timezone": "America/New_York",
