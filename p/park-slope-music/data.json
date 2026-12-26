@@ -1,32 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-25T11:00:00",
-      "title": "Makers Guild Holiday Passport",
-      "venue": "Industry City",
-      "start_time": "11:00 AM ET",
-      "end_time": "6:00 PM ET",
-      "start_time_raw": "11:00 AM",
-      "end_time_raw": "6:00 PM",
-      "description": "Happening throughout December:\nShop, explore and play your way through the Makers Guild this holiday season. Collect 8 stamps for a chance to win a $200 AMEX gift card!\nHOW IT WORKS\n\nGrab a passport. Pick one up at at the entrance to the Makers Guild or at any participating shop.\nEarn stamps. Complete activities at the shops below. Some earn 1 stamp, some earn 2.\nFill it out. Once you&#8217;ve collected 8 stamps, add your name and email to the back of your passport.\nDrop it off. Leave your passport in the mailbox at the top of the Makers Guild stairs by December 31.\nWin! You&#8217;ll be entered to win a $200 AMEX gift card*.\n\nMore info and full list of participating businesses here.",
-      "extraction_method": "api",
-      "vendor": "Makers Guild Holiday Passport",
-      "location": "Industry City"
-    },
-    {
-      "date": "2026-12-25T12:00:00+00:00",
-      "title": "CLOSED! HAPPY HOLIDAYS, GO HOME AND DRINK IN YOUR BED.(Other)",
-      "venue": "Young Ethel's",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "CLOSED! HAPPY HOLIDAYS, GO HOME AND DRINK IN YOUR BED.(Other)",
-      "location": "Young Ethel's"
-    },
-    {
       "date": "2026-12-26T11:00:00",
       "title": "Makers Guild Holiday Passport",
       "venue": "Industry City",
@@ -376,10 +350,62 @@
       "extraction_method": "html",
       "vendor": "THE RESIDENCY(Music)",
       "location": "Young Ethel's"
+    },
+    {
+      "date": "2027-01-02T12:00:00+00:00",
+      "title": "NINJAMAN PRESENTS MUSIC MATINEE SHOW(Music)",
+      "venue": "Young Ethel's",
+      "start_time": null,
+      "end_time": "6:00 PM ET",
+      "start_time_raw": null,
+      "end_time_raw": "6:00 PM",
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "NINJAMAN PRESENTS MUSIC MATINEE SHOW(Music)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2027-01-02T12:00:00+00:00",
+      "title": "RAYMOND BALLY// GREEN CITY TREES// THE MAJESTIES(Music)",
+      "venue": "Young Ethel's",
+      "start_time": "9:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "9:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "RAYMOND BALLY// GREEN CITY TREES// THE MAJESTIES(Music)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2027-01-02T16:30:00",
+      "title": "Industry City Gourmet Food and Drinks Tour",
+      "venue": "Industry City",
+      "start_time": "4:30 PM ET",
+      "end_time": "7:30 PM ET",
+      "start_time_raw": "4:30 PM",
+      "end_time_raw": "7:30 PM",
+      "description": "Set against the iconic backdrop of Sunset Park\u2019s historic waterfront, the massive, revitalized structures of Industry City form a breathtaking stage for an exclusive culinary journey. This premium food and cocktail tour is a curated exploration of taste and craft, transforming an evening into a memorable, high-end experience.\nYour adventure begins with artistic bonbons at Lilac Chocolates, explores gourmet imports at Sahadi\u2019s, and includes a refined whiskey tasting at Fort Hamilton Distillery, followed by a sophisticated sake flight. Savor additional artisanal discoveries within the awe-inspiring industrial halls.\nPerfect as a distinctive date night, this tour is also fully customizable for private groups and corporate retreats. We specialize in tailoring this engaging experience for team-building and client entertainment, making it an ideal one-day corporate outing. A sophisticated mini-vacation for locals and a profound discovery for visitors.",
+      "extraction_method": "api",
+      "vendor": "Industry City Gourmet Food and Drinks Tour",
+      "location": "Industry City"
+    },
+    {
+      "date": "2027-01-02T18:30:00",
+      "title": "THE QUE LINDAS// KAREN HUDSON RIVER BAND(Music)",
+      "venue": "Young Ethel's",
+      "start_time": "6:30 PM ET",
+      "end_time": null,
+      "start_time_raw": "6:30 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "THE QUE LINDAS// KAREN HUDSON RIVER BAND(Music)",
+      "location": "Young Ethel's"
     }
   ],
-  "updated": "2026-12-25T11:16:18.742933+00:00",
-  "total_events": 29,
+  "updated": "2026-12-26T11:16:33.100899+00:00",
+  "total_events": 31,
   "site_name": "Park Slope Indie Music Events",
   "site_key": "park-slope-music",
   "timezone": "America/New_York",
