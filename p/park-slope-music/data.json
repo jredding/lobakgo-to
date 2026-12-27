@@ -1,45 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-26T11:00:00",
-      "title": "Makers Guild Holiday Passport",
-      "venue": "Industry City",
-      "start_time": "11:00 AM ET",
-      "end_time": "6:00 PM ET",
-      "start_time_raw": "11:00 AM",
-      "end_time_raw": "6:00 PM",
-      "description": "Happening throughout December:\nShop, explore and play your way through the Makers Guild this holiday season. Collect 8 stamps for a chance to win a $200 AMEX gift card!\nHOW IT WORKS\n\nGrab a passport. Pick one up at at the entrance to the Makers Guild or at any participating shop.\nEarn stamps. Complete activities at the shops below. Some earn 1 stamp, some earn 2.\nFill it out. Once you&#8217;ve collected 8 stamps, add your name and email to the back of your passport.\nDrop it off. Leave your passport in the mailbox at the top of the Makers Guild stairs by December 31.\nWin! You&#8217;ll be entered to win a $200 AMEX gift card*.\n\nMore info and full list of participating businesses here.",
-      "extraction_method": "api",
-      "vendor": "Makers Guild Holiday Passport",
-      "location": "Industry City"
-    },
-    {
-      "date": "2026-12-26T12:00:00+00:00",
-      "title": "CLOSED! HAPPY HOLIDAYS, GO HOME AND DRINK IN YOUR BED.(Other)",
-      "venue": "Young Ethel's",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "CLOSED! HAPPY HOLIDAYS, GO HOME AND DRINK IN YOUR BED.(Other)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-26T16:30:00",
-      "title": "Industry City Gourmet Food and Drinks Tour",
-      "venue": "Industry City",
-      "start_time": "4:30 PM ET",
-      "end_time": "7:30 PM ET",
-      "start_time_raw": "4:30 PM",
-      "end_time_raw": "7:30 PM",
-      "description": "Set against the iconic backdrop of Sunset Park\u2019s historic waterfront, the massive, revitalized structures of Industry City form a breathtaking stage for an exclusive culinary journey. This premium food and cocktail tour is a curated exploration of taste and craft, transforming an evening into a memorable, high-end experience.\nYour adventure begins with artistic bonbons at Lilac Chocolates, explores gourmet imports at Sahadi\u2019s, and includes a refined whiskey tasting at Fort Hamilton Distillery, followed by a sophisticated sake flight. Savor additional artisanal discoveries within the awe-inspiring industrial halls.\nPerfect as a distinctive date night, this tour is also fully customizable for private groups and corporate retreats. We specialize in tailoring this engaging experience for team-building and client entertainment, making it an ideal one-day corporate outing. A sophisticated mini-vacation for locals and a profound discovery for visitors.",
-      "extraction_method": "api",
-      "vendor": "Industry City Gourmet Food and Drinks Tour",
-      "location": "Industry City"
-    },
-    {
       "date": "2026-12-27T11:00:00",
       "title": "Makers Guild Holiday Passport",
       "venue": "Industry City",
@@ -180,19 +141,6 @@
       "description": null,
       "extraction_method": "html",
       "vendor": "BEANIE BABE COMEDY(Standup )",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-29T12:00:00+00:00",
-      "title": "TBA BUT I THINK MUSIC(Music)",
-      "venue": "Young Ethel's",
-      "start_time": "9:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "9:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "TBA BUT I THINK MUSIC(Music)",
       "location": "Young Ethel's"
     },
     {
@@ -402,9 +350,61 @@
       "extraction_method": "html",
       "vendor": "THE QUE LINDAS// KAREN HUDSON RIVER BAND(Music)",
       "location": "Young Ethel's"
+    },
+    {
+      "date": "2027-01-03T12:00:00+00:00",
+      "title": "THE JAMES ROCKET// POPPY(Music)",
+      "venue": "Young Ethel's",
+      "start_time": null,
+      "end_time": "4:00 PM ET",
+      "start_time_raw": null,
+      "end_time_raw": "4:00 PM",
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "THE JAMES ROCKET// POPPY(Music)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2027-01-03T12:00:00+00:00",
+      "title": "A COSMIC WINGSPAN// LEAD IN BONE(Music)",
+      "venue": "Young Ethel's",
+      "start_time": "5:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "5:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "A COSMIC WINGSPAN// LEAD IN BONE(Music)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2027-01-03T12:00:00+00:00",
+      "title": "LA BOIX PRESENTED BY MASC. ARI AND GOMORRAH(Draglesque)",
+      "venue": "Young Ethel's",
+      "start_time": "9:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "9:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "LA BOIX PRESENTED BY MASC. ARI AND GOMORRAH(Draglesque)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2027-01-03T16:00:00",
+      "title": "Introduction to Sake Tasting Class and Brewery Tour",
+      "venue": "Industry City",
+      "start_time": "4:00 PM ET",
+      "end_time": "5:30 PM ET",
+      "start_time_raw": "4:00 PM",
+      "end_time_raw": "5:30 PM",
+      "description": "If you\u2019ve wanted to learn the basics of sake in a fun and approachable way, this Introduction to Sake tasting class is for you! Join us in person at the Sake Studies Center at Brooklyn Kura in NYC to learn the basics of sake and enjoy a guided tasting of the most delicious sakes. We invite you to taste and learn about sake where sake is made! Get a guided brewery tour, taste and explore a set of 5 premium sakes including some fresh from the press! Let\u2019s level up your sake knowledge and have fun doing it!\nWhat\u2019s included:\nA welcome sake to get you started!\nSake 101 presentation to cover all the basics\nGuided Tasting of 4 Brooklyn Kura craft sakes as well as a premium sake from Japan.\nHandouts so you can bring your sake knowledge home\nTasting some sake fresh from the press!\nGuided tour through our new Sake Brewery\nSome nibbles to pair with your sakes\nGIVING THIS CLASS AS A GIFT??\nYou can send an e-gift card for our &#8220;Introduction to Sake&#8221; class.\nTo purchase an electronic gift card, Please visit:\nhttps://www.sakestudiescenter.com/giftcard",
+      "extraction_method": "api",
+      "vendor": "Introduction to Sake Tasting Class and Brewery Tour",
+      "location": "Industry City"
     }
   ],
-  "updated": "2026-12-26T11:16:33.100899+00:00",
+  "updated": "2026-12-27T11:16:21.505923+00:00",
   "total_events": 31,
   "site_name": "Park Slope Indie Music Events",
   "site_key": "park-slope-music",
