@@ -1,58 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-30T00:00:00",
-      "title": "Gone Fishing with Wally Baram and Vikrant Sunderlal",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "Gone Fishing with Wally Baram and Vikrant Sunderlal",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-30T00:00:00",
-      "title": "Aparna Nancherla Is Trying\u2026ONE MORE TIME THIS YEAR!!!",
-      "venue": "Union Hall",
-      "start_time": null,
-      "end_time": null,
-      "start_time_raw": null,
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "Aparna Nancherla Is Trying\u2026ONE MORE TIME THIS YEAR!!!",
-      "location": "Union Hall"
-    },
-    {
-      "date": "2026-12-30T12:00:00+00:00",
-      "title": "TBA, BUT BANDS I THINK(Music)",
-      "venue": "Young Ethel's",
-      "start_time": "9:00 PM ET",
-      "end_time": null,
-      "start_time_raw": "9:00 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "TBA, BUT BANDS I THINK(Music)",
-      "location": "Young Ethel's"
-    },
-    {
-      "date": "2026-12-30T19:30:00",
-      "title": "WE HAVE FUN STANDUP BROUGHT TO YOU BY DAN AND ZACH(Music)",
-      "venue": "Young Ethel's",
-      "start_time": "7:30 PM ET",
-      "end_time": null,
-      "start_time_raw": "7:30 PM",
-      "end_time_raw": null,
-      "description": null,
-      "extraction_method": "html",
-      "vendor": "WE HAVE FUN STANDUP BROUGHT TO YOU BY DAN AND ZACH(Music)",
-      "location": "Young Ethel's"
-    },
-    {
       "date": "2026-12-31T00:00:00",
       "title": "Best Year Ever",
       "venue": "Union Hall",
@@ -350,10 +298,36 @@
       "extraction_method": "html",
       "vendor": "WE HAVE FUN STANDUP BROUGHT TO YOU BY DAN AND ZACH(Standup )",
       "location": "Young Ethel's"
+    },
+    {
+      "date": "2027-01-07T12:00:00+00:00",
+      "title": "THE YOUNG ETHEL\u2019S BAR-PROV EXPERIMENT(Improv Comedy)",
+      "venue": "Young Ethel's",
+      "start_time": "10:00 PM ET",
+      "end_time": null,
+      "start_time_raw": "10:00 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "THE YOUNG ETHEL\u2019S BAR-PROV EXPERIMENT(Improv Comedy)",
+      "location": "Young Ethel's"
+    },
+    {
+      "date": "2027-01-07T16:30:00",
+      "title": "A FAMILY FRIENDLY, HAPPY HOUR FEATURING A SING-ALONG FROM MR. RICHARD FROM ROCKNESS(Music)",
+      "venue": "Young Ethel's",
+      "start_time": "4:30 PM ET",
+      "end_time": null,
+      "start_time_raw": "4:30 PM",
+      "end_time_raw": null,
+      "description": null,
+      "extraction_method": "html",
+      "vendor": "A FAMILY FRIENDLY, HAPPY HOUR FEATURING A SING-ALONG FROM MR. RICHARD FROM ROCKNESS(Music)",
+      "location": "Young Ethel's"
     }
   ],
-  "updated": "2026-12-30T11:16:02.730712+00:00",
-  "total_events": 27,
+  "updated": "2026-12-31T11:19:41.462745+00:00",
+  "total_events": 25,
   "site_name": "Park Slope Indie Music Events",
   "site_key": "park-slope-music",
   "timezone": "America/New_York",
